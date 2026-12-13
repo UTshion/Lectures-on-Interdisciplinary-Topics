@@ -2,9 +2,9 @@
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" default-locale="ja-JP">
   <info>
     <title>Custom Japanese Legal Style</title>
-    <id>http://www.zotero.org/styles/custom-japanese-legal</id>
+    <id>https://github.com/UTshion/Lectures-on-Interdisciplinary-Topics/blob/main/labor_law_seminar/law_study/libs/rsj-conf/rsj-conf.csl</id>
     <author>
-      <name>Your Name</name>
+      <name>UTshion</name>
     </author>
     <category citation-format="numeric"/>
     <category field="law"/>
